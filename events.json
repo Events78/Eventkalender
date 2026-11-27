@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "titel": "Event-Guide Dezember 2026",
+    "untertitel": "Konzerte, Märkte, Shows und Silvester",
+    "zeitraum": "30.11. bis 31.12.2026",
+    "stand": "27.11.2026",
+    "hinweis": "Alle Angaben ohne Gewähr. Bitte vor dem Besuch beim Veranstalter prüfen."
+  },
+  "regionen": {
+    "osnabrueck": { "name": "Osnabrück", "farbe": "#9B2C3F" },
+    "osnabruecker-land": { "name": "Osnabrücker Land", "farbe": "#6E2C5C" },
+    "muenster": { "name": "Münster", "farbe": "#1F6B57" },
+    "minden": { "name": "Minden", "farbe": "#2A5C9A" },
+    "diepholz": { "name": "Diepholz", "farbe": "#7A4E0A" }
+  },
+  "maerkte": [
+    { "icon": "tree", "titel": "Historischer Weihnachtsmarkt", "zeitraum": "bis 22.12.", "ort": "Marktplatz, Marienkirche, Stadtwaage und Domvorplatz", "region": "osnabrueck" },
+    { "icon": "tree", "titel": "Weihnachtszauber", "zeitraum": "bis 20.12., Di bis So", "ort": "Weißenburger Platz, die ruhigere Alternative zur Innenstadt", "region": "osnabrueck" },
+    { "icon": "tent", "titel": "Roncalli Weihnachtscircus", "zeitraum": "16.12. bis 06.01.", "ort": "An der Halle Gartlage", "region": "osnabrueck" },
+    { "icon": "tree", "titel": "Sechs Weihnachtsmärkte", "zeitraum": "bis 23.12.", "ort": "Rathaus, Aegidii, Kiepenkerl und Harsewinkelplatz. So bis Do 11 bis 20 Uhr, Fr und Sa 11 bis 21 Uhr", "region": "muenster" },
+    { "icon": "star", "titel": "Lichtermarkt St. Lamberti und Giebelhüüskesmarkt", "zeitraum": "bis 22.12.", "ort": "Lambertikirche und Überwasserkirche", "region": "muenster" },
+    { "icon": "tree", "titel": "Meller Weihnachtsmarkt", "zeitraum": "bis 13.12.", "ort": "Rathausplatz", "region": "osnabruecker-land" },
+    { "icon": "tree", "titel": "Weihnachtsmarkt Diepholz", "zeitraum": "bis 13.12.", "ort": "Rathausplatz", "region": "diepholz" },
+    { "icon": "tree", "titel": "Mindener Weihnachtsmarkt", "zeitraum": "bis 30.12.", "ort": "Altstadt. Am 24.12. nur 11 bis 14 Uhr, 25. und 26.12. geschlossen", "region": "minden" }
+  ],
+  "wochen": [
+    {
+      "kw": 49, "von": "30.11.", "bis": "06.12.",
+      "termine": [
+        { "tag": "Mi", "datum": "02.", "icon": "note", "titel": "GREGORIAN, The Magical Christmas Tour", "ort": "MCC Halle Münsterland", "region": "muenster" },
+        { "tag": "Mi", "datum": "02.", "icon": "note", "titel": "London Brass", "ort": "Theater Münster, Großes Haus", "region": "muenster" },
+        { "tag": "Do–Mo", "datum": "03.–07.", "icon": "tree", "titel": "Weihnachtsmarkt Lübbecke", "ort": "Innenstadt, Kreis Minden-Lübbecke", "region": "minden" },
+        { "tag": "Fr", "datum": "04.", "icon": "note", "titel": "Le Fly, Club Tour", "ort": "Münster", "region": "muenster" },
+        { "tag": "Fr–So", "datum": "04.–06.", "icon": "tree", "titel": "Nikolaus- und Weihnachtsmarkt", "ort": "Am Alten Gradierwerk, Bad Rothenfelde", "region": "osnabruecker-land" },
+        { "tag": "Sa", "datum": "05.", "icon": "note", "titel": "Weihnachten mit Salut Salon", "ort": "Congress-Saal, Halle Münsterland", "region": "muenster" },
+        { "tag": "So", "datum": "06.", "icon": "star", "titel": "Let It Snow, The Christmas Show", "ort": "Congress-Saal, Halle Münsterland", "region": "muenster" }
+      ]
+    },
+    {
+      "kw": 50, "von": "07.12.", "bis": "13.12.",
+      "termine": [
+        { "tag": "Mi", "datum": "09.", "icon": "note", "titel": "Maybebop, Schöner Schein", "ort": "Europasaal, OsnabrückHalle", "region": "osnabrueck" },
+        { "tag": "Fr", "datum": "11.", "icon": "note", "titel": "Lichterkinder Live, Millionen Sterne Tour", "ort": "Europa-Saal, OsnabrückHalle", "region": "osnabrueck" },
+        { "tag": "Sa", "datum": "12.", "icon": "ticket", "titel": "Mirja Boes & die HonkeyDonkeys, carpfe diem!", "ort": "Kongress-Saal, OsnabrückHalle", "region": "osnabrueck" },
+        { "tag": "Sa", "datum": "12.", "icon": "note", "titel": "Tristan Brusch, Am Anfang Tour", "ort": "Gleis 22", "region": "muenster" },
+        { "tag": "Sa", "datum": "12.", "icon": "dinner", "titel": "Krimidinner", "ort": "Scarabeo am Schwanenteich", "region": "minden" },
+        { "tag": "So", "datum": "13.", "icon": "tree", "titel": "Letzter Tag der Weihnachtsmärkte Melle und Diepholz", "ort": "jeweils Rathausplatz", "region": "osnabruecker-land" }
+      ]
+    },
+    {
+      "kw": 51, "von": "14.12.", "bis": "20.12.",
+      "termine": [
+        { "tag": "Di", "datum": "15.", "icon": "note", "titel": "BAP, Fünfzig Jahre, Die Zielgerade", "ort": "Halle Münsterland", "region": "muenster" },
+        { "tag": "Mi", "datum": "16.", "icon": "star", "titel": "Der Nussknacker, International Ballet Company Italia", "ort": "Congress-Saal, Halle Münsterland", "region": "muenster" },
+        { "tag": "Mi", "datum": "16.", "icon": "note", "titel": "DIKKA, Boah ist das krass", "ort": "Europa-Saal, OsnabrückHalle", "region": "osnabrueck" },
+        { "tag": "ab", "datum": "16.", "icon": "tent", "titel": "Roncalli Weihnachtscircus", "ort": "An der Halle Gartlage, bis 06.01.", "region": "osnabrueck" },
+        { "tag": "Fr", "datum": "18.", "icon": "note", "titel": "Ray Wilson & Band, European Tour", "ort": "Jovel Music Hall", "region": "muenster" },
+        { "tag": "Fr", "datum": "18.", "icon": "ticket", "titel": "Love Letters, Thiele-Neumann-Theater", "ort": "Lagerhalle Spitzboden", "region": "osnabrueck" },
+        { "tag": "Fr–Sa", "datum": "18.–19.", "icon": "note", "titel": "Christian Steiffen, Ich komme!", "ort": "Europa-Saal, OsnabrückHalle", "region": "osnabrueck" },
+        { "tag": "Sa", "datum": "19.", "icon": "note", "titel": "Das Panikorchester & Special Guests", "ort": "Jovel Music Hall", "region": "muenster" },
+        { "tag": "Sa", "datum": "19.", "icon": "note", "titel": "Die Lieferanten", "ort": "Hot Jazz Club", "region": "muenster" },
+        { "tag": "Sa", "datum": "19.", "icon": "star", "titel": "Das Weihnachtsmusical Bethlehem", "ort": "MCC Halle Münsterland", "region": "muenster" },
+        { "tag": "So", "datum": "20.", "icon": "note", "titel": "Das Panikorchester, Zusatzshow", "ort": "Jovel Music Hall", "region": "muenster" },
+        { "tag": "So", "datum": "20.", "icon": "star", "titel": "Aladin, das Musical", "ort": "Europa-Saal, OsnabrückHalle", "region": "osnabrueck" },
+        { "tag": "So", "datum": "20.", "icon": "ticket", "titel": "Dennis Gastmann erfährt Europa", "ort": "Lesung, Lagerhalle Spitzboden", "region": "osnabrueck" }
+      ]
+    },
+    {
+      "kw": 52, "von": "21.12.", "bis": "27.12.",
+      "termine": [
+        { "tag": "Di", "datum": "22.", "icon": "tree", "titel": "Letzter Tag: Historischer Weihnachtsmarkt", "ort": "Marktplatz, Marienkirche und Domvorplatz", "region": "osnabrueck" },
+        { "tag": "Di", "datum": "22.", "icon": "star", "titel": "Letzter Tag: Lichtermarkt und Giebelhüüskesmarkt", "ort": "Lambertikirche und Überwasserkirche", "region": "muenster" },
+        { "tag": "Mi", "datum": "23.", "icon": "tree", "titel": "Letzter Tag der übrigen Münsteraner Märkte", "ort": "Rathaus, Aegidii, Kiepenkerl und Harsewinkelplatz", "region": "muenster" },
+        { "tag": "Do", "datum": "24.", "icon": "tree", "titel": "Weihnachtsmarkt Minden an Heiligabend", "ort": "Altstadt, nur 11 bis 14 Uhr. Bis 30.12. geöffnet, 25. und 26.12. geschlossen", "region": "minden" },
+        { "tag": "So", "datum": "27.", "icon": "note", "titel": "Vivaldi, Die Vier Jahreszeiten", "ort": "Philharmonie der Solisten, Friedenskapelle", "region": "muenster" }
+      ]
+    },
+    {
+      "kw": 53, "von": "28.12.", "bis": "31.12.", "titel": "KW 53 und Silvester",
+      "termine": [
+        { "tag": "Di", "datum": "29.", "icon": "note", "titel": "Dirty Deeds, A Tribute to AC/DC", "ort": "Lagerhalle Saal", "region": "osnabrueck" },
+        { "tag": "ab", "datum": "30.", "icon": "star", "titel": "Holiday on Ice, MIRAGE", "ort": "MCC Halle Münsterland, bis 02.01.", "region": "muenster" },
+        { "tag": "Do", "datum": "31.", "icon": "glass", "silvester": true, "titel": "Silvesterparty mit Buffet, Live Band und Disco", "ort": "Lagerhalle Saal, ab 18:30 Uhr", "region": "osnabrueck" },
+        { "tag": "Do", "datum": "31.", "icon": "glass", "silvester": true, "titel": "Silvesterparty für Singles, Paare und Gruppen", "ort": "Clubhaus TSG Burg Gretesch, ab 19:30 Uhr", "region": "osnabrueck" },
+        { "tag": "Do", "datum": "31.", "icon": "glass", "silvester": true, "titel": "Rosenhof Silvester Party mit DJ Timo Hillemeier", "ort": "Rosenhof", "region": "osnabrueck" },
+        { "tag": "Do", "datum": "31.", "icon": "glass", "silvester": true, "titel": "Silvester Voyage", "ort": "Botschaft", "region": "osnabrueck" },
+        { "tag": "Do", "datum": "31.", "icon": "glass", "silvester": true, "titel": "Toucan Night, Silvesterparty", "ort": "Van der Valk Hotel, Melle", "region": "osnabruecker-land" }
+      ]
+    }
+  ],
+  "tipps": {
+    "paerchen": [
+      { "icon": "lantern", "titel": "Nachtwächter-Rundgang im adventlichen Münster", "text": "Freitags und samstags im Advent, Beginn 20:30 Uhr" },
+      { "icon": "glass", "titel": "Weihnachtliche Stadtführung mit Glühwein", "text": "Münster, an den Adventssamstagen um 14 Uhr, Treffpunkt Münster Information" },
+      { "icon": "tree", "titel": "Weihnachtszauber am Weißenburger Platz", "text": "Osnabrück, kleiner und gemütlicher Markt für einen Abend zu zweit, bis 20.12." },
+      { "icon": "note", "titel": "Salut Salon (05.12.) und Vivaldi (27.12.)", "text": "Ruhige Konzertabende in Münster, Halle Münsterland und Friedenskapelle" },
+      { "icon": "dinner", "titel": "Krimidinner in Minden", "text": "Samstag, 12.12., Scarabeo am Schwanenteich" }
+    ],
+    "gruppen": [
+      { "icon": "glass", "titel": "Silvesterparty für Singles, Paare und Gruppen", "text": "31.12., ab 19:30 Uhr, Clubhaus TSG Burg Gretesch, Osnabrück" },
+      { "icon": "tent", "titel": "Roncalli Weihnachtscircus und Holiday on Ice", "text": "Osnabrück ab 16.12., Münster vom 30.12. bis 02.01." },
+      { "icon": "note", "titel": "Das Panikorchester", "text": "19. und 20.12., Jovel Music Hall, Münster" },
+      { "icon": "tree", "titel": "Glühweinrunde über die sechs Münsteraner Märkte", "text": "Bis 23.12., So bis Do 11 bis 20 Uhr, Fr und Sa 11 bis 21 Uhr" }
+    ]
+  }
+}
