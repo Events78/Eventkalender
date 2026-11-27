@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event-Guide Dezember 2026</title>
+<meta name="description" content="Konzerte, Märkte, Shows und Silvester in Osnabrück, Münsterland, Minden und Diepholz.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <svg class="hero-art" viewBox="0 0 900 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="770" cy="92" r="38" fill="#E0A458"/>
+    <circle cx="788" cy="82" r="34" fill="#14213D"/>
+    <g fill="#F6EBD9">
+      <circle cx="120" cy="60" r="2.5" opacity=".6"/><circle cx="260" cy="40" r="2" opacity=".5"/>
+      <circle cx="380" cy="90" r="3" opacity=".5"/><circle cx="520" cy="50" r="2" opacity=".6"/>
+      <circle cx="640" cy="120" r="2.5" opacity=".5"/><circle cx="860" cy="170" r="2" opacity=".6"/>
+      <circle cx="60" cy="150" r="2" opacity=".5"/><circle cx="690" cy="30" r="2" opacity=".5"/>
+    </g>
+    <path d="M30 400L60 270L90 400Z" fill="#1D2E52"/>
+    <path d="M108 400L130 315L152 400Z" fill="#243760"/>
+    <path d="M785 400L820 250L855 400Z" fill="#1D2E52"/>
+    <path d="M845 400L870 305L895 400Z" fill="#243760"/>
+    <path d="M720 400L742 322L764 400Z" fill="#243760"/>
+  </svg>
+  <div class="wrap hero-text">
+    <p class="kicker" id="kicker">Event-Guide</p>
+    <h1 id="titel">Event-Guide</h1>
+    <p class="sub" id="untertitel"></p>
+    <p class="zeitraum" id="zeitraum"></p>
+  </div>
+</header>
+
+<nav class="filterbar" aria-label="Filter">
+  <div class="wrap filterrow">
+    <div class="chips" id="chips" role="group" aria-label="Region wählen"></div>
+    <label class="search">
+      <span class="sr">Suche</span>
+      <input id="suche" type="search" placeholder="Suchen, z. B. Silvester" autocomplete="off">
+    </label>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div id="fehler" class="fehler" hidden></div>
+
+  <section id="sek-maerkte" aria-labelledby="h-maerkte">
+    <h2 id="h-maerkte">Durchgehend im Advent</h2>
+    <p class="lead">Märkte und Shows, die über mehrere Wochen laufen.</p>
+    <div class="cards" id="maerkte"></div>
+  </section>
+
+  <div id="wochen"></div>
+
+  <section id="sek-tipps" aria-labelledby="h-tipps">
+    <h2 id="h-tipps">Tipps</h2>
+    <div class="tippgrid">
+      <div>
+        <h3 class="tipphead"><span class="tippicon" id="ic-paar"></span>Für Pärchen</h3>
+        <ul class="tipps" id="tipps-paar"></ul>
+      </div>
+      <div>
+        <h3 class="tipphead"><span class="tippicon" id="ic-gruppe"></span>Für Gruppen</h3>
+        <ul class="tipps" id="tipps-gruppe"></ul>
+      </div>
+    </div>
+  </section>
+
+  <p id="leer" class="leer" hidden>Keine Treffer. Wähle eine andere Region oder ändere die Suche.</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p id="hinweis"></p>
+    <p id="stand"></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
