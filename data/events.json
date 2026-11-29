@@ -1,7 +1,7 @@
 {
   "meta": {
     "titel": "Event-Guide Dezember 2026",
-    "untertitel": "Konzerte, Märkte, Shows und Silvester in Osnabrück, Münsterland, Hannover, Minden, Borken und Emsland",
+    "untertitel": "Konzerte, Märkte, Shows und Silvester in Osnabrück, Münsterland, Hannover, Bielefeld, Minden, Borken, Coesfeld und Emsland",
     "zeitraum": "30.11. bis 31.12.2026",
     "stand": "29.11.2026",
     "hinweis": "Alle Angaben ohne Gewähr. Bitte vor dem Besuch beim Veranstalter prüfen."
@@ -38,6 +38,14 @@
     "emsland": {
       "name": "Emsland",
       "farbe": "#1C7A8C"
+    },
+    "bielefeld": {
+      "name": "Bielefeld",
+      "farbe": "#5B4B9A"
+    },
+    "coesfeld": {
+      "name": "Coesfeld",
+      "farbe": "#8C6D1F"
     }
   },
   "maerkte": [
@@ -138,6 +146,34 @@
       "zeitraum": "bis 27.12.",
       "ort": "Innenstadt Lingen (Ems)",
       "region": "emsland"
+    },
+    {
+      "icon": "tree",
+      "titel": "Bielefelder Weihnachtsmarkt",
+      "zeitraum": "bis 30.12., geschlossen 24. bis 26.12.",
+      "ort": "Innenstadt: Alter Markt, Jahnplatz, Altstädter Kirchplatz. So bis Do 12 bis 21 Uhr, Fr und Sa 12 bis 22 Uhr",
+      "region": "bielefeld"
+    },
+    {
+      "icon": "tent",
+      "titel": "Circus Flic Flac, Die 12. X-MAS Show",
+      "zeitraum": "17.12. bis 10.01.",
+      "ort": "Bielefeld",
+      "region": "bielefeld"
+    },
+    {
+      "icon": "tree",
+      "titel": "Dülmener Winter",
+      "zeitraum": "Wochenenden bis 21.12.",
+      "ort": "Marktplatz Dülmen",
+      "region": "coesfeld"
+    },
+    {
+      "icon": "tree",
+      "titel": "Velener Waldweihnachtsmarkt",
+      "zeitraum": "bis 20.12.",
+      "ort": "Eschstraße 118, Velen",
+      "region": "borken"
     }
   ],
   "wochen": [
@@ -219,6 +255,14 @@
           "region": "hannover"
         },
         {
+          "tag": "Fr–So",
+          "datum": "04.–06.",
+          "icon": "tree",
+          "titel": "Weihnachtsmarkt in der Pfauengasse",
+          "ort": "Pfauengasse, Coesfeld",
+          "region": "coesfeld"
+        },
+        {
           "tag": "Sa",
           "datum": "05.",
           "icon": "note",
@@ -251,6 +295,14 @@
           "region": "hannover"
         },
         {
+          "tag": "Sa",
+          "datum": "05.",
+          "icon": "tree",
+          "titel": "Nottulner Weihnachtsmarkt und Havixbecker Nikolausmarkt",
+          "ort": "Stiftsplatz Nottuln, Ortsmitte Havixbeck, 05. und 06.12.",
+          "region": "coesfeld"
+        },
+        {
           "tag": "So",
           "datum": "06.",
           "icon": "star",
@@ -265,6 +317,30 @@
           "titel": "Adventskonzert mit Mädchenchor und RIAS Kammerchor",
           "ort": "Marktkirche",
           "region": "hannover"
+        },
+        {
+          "tag": "So",
+          "datum": "06.",
+          "icon": "note",
+          "titel": "Kathy Kelly, Das Weihnachtskonzert",
+          "ort": "Altstädter Nicolaikirche",
+          "region": "bielefeld"
+        },
+        {
+          "tag": "So",
+          "datum": "06.",
+          "icon": "ticket",
+          "titel": "XMAS HAPPENS! Die Weihnachtsshow mit Ruthe und Gästen",
+          "ort": "Lokschuppen",
+          "region": "bielefeld"
+        },
+        {
+          "tag": "So",
+          "datum": "06.",
+          "icon": "star",
+          "titel": "WOW Varieté, Ein Abend zum Staunen (letzter Tag)",
+          "ort": "Spiegelzelt",
+          "region": "bielefeld"
         }
       ]
     },
@@ -306,12 +382,36 @@
           "region": "hannover"
         },
         {
+          "tag": "Mi",
+          "datum": "09.",
+          "icon": "note",
+          "titel": "Sondaschule, Wir bleiben Wach Tour",
+          "ort": "Lokschuppen",
+          "region": "bielefeld"
+        },
+        {
+          "tag": "Mi",
+          "datum": "09.",
+          "icon": "star",
+          "titel": "Die Rückkehr der Bielefelder Weihnachtsgeschichte (bis 20.12.)",
+          "ort": "Spiegelzelt",
+          "region": "bielefeld"
+        },
+        {
           "tag": "Do",
           "datum": "10.",
           "icon": "note",
           "titel": "In Extremo, Tranquilo II (Akustik)",
           "ort": "Theater am Aegi",
           "region": "hannover"
+        },
+        {
+          "tag": "Do",
+          "datum": "10.",
+          "icon": "ticket",
+          "titel": "Bülent Ceylan, Diktatürk",
+          "ort": "Stadthalle Bielefeld",
+          "region": "bielefeld"
         },
         {
           "tag": "Fr",
@@ -386,6 +486,22 @@
           "region": "hannover"
         },
         {
+          "tag": "Sa",
+          "datum": "12.",
+          "icon": "note",
+          "titel": "Winterliche Weihnachten mit DIKKA",
+          "ort": "Stadthalle Bielefeld",
+          "region": "bielefeld"
+        },
+        {
+          "tag": "Sa",
+          "datum": "12.",
+          "icon": "tree",
+          "titel": "Visbecker Lichter",
+          "ort": "Dernekamp 40, Dülmen, 12. und 13.12.",
+          "region": "coesfeld"
+        },
+        {
           "tag": "So",
           "datum": "13.",
           "icon": "tree",
@@ -416,6 +532,14 @@
           "titel": "Weihnachtskonzert der Musikschule, Advent (Ort und Zeit laut Veranstalterseite prüfen)",
           "ort": "Theater Meppen",
           "region": "emsland"
+        },
+        {
+          "tag": "So",
+          "datum": "13.",
+          "icon": "glass",
+          "titel": "SingAlong, Das große Mitsing-Event, Weihnachtssingen",
+          "ort": "Movie, Bielefeld",
+          "region": "bielefeld"
         }
       ]
     },
@@ -465,6 +589,22 @@
           "region": "hannover"
         },
         {
+          "tag": "Di",
+          "datum": "15.",
+          "icon": "note",
+          "titel": "Daniel Hope",
+          "ort": "Rudolf-Oetker-Halle",
+          "region": "bielefeld"
+        },
+        {
+          "tag": "Di",
+          "datum": "15.",
+          "icon": "ticket",
+          "titel": "Hazel Brugger, Good Evening Europe",
+          "ort": "Stadthalle Bielefeld",
+          "region": "bielefeld"
+        },
+        {
           "tag": "Mi",
           "datum": "16.",
           "icon": "star",
@@ -497,12 +637,28 @@
           "region": "hannover"
         },
         {
+          "tag": "Mi",
+          "datum": "16.",
+          "icon": "note",
+          "titel": "Prime Orchestra, Rock Sympho Show",
+          "ort": "Lokschuppen",
+          "region": "bielefeld"
+        },
+        {
           "tag": "Do",
           "datum": "17.",
           "icon": "tent",
           "titel": "Weihnachtscircus Hannover, 8. Grand Prix der Artisten (laut Seite bis 31.12. oder 03.01.)",
           "ort": "Schützenplatz",
           "region": "hannover"
+        },
+        {
+          "tag": "Do",
+          "datum": "17.",
+          "icon": "tent",
+          "titel": "Flic Flac, Die 12. X-MAS Show (bis 10.01.)",
+          "ort": "Circus Flic Flac, Bielefeld",
+          "region": "bielefeld"
         },
         {
           "tag": "Fr",
@@ -543,6 +699,22 @@
           "titel": "J.S. Bach, Weihnachtsoratorium",
           "ort": "Marktkirche",
           "region": "hannover"
+        },
+        {
+          "tag": "Fr",
+          "datum": "18.",
+          "icon": "dinner",
+          "titel": "Tatort-Dinner, Vorhang auf für Mord",
+          "ort": "Habichtshöhe Restaurant & Events, Bielefeld",
+          "region": "bielefeld"
+        },
+        {
+          "tag": "Fr",
+          "datum": "18.",
+          "icon": "note",
+          "titel": "The KaiserBeats, XmasBeatParty",
+          "ort": "Jazzclub Bielefeld",
+          "region": "bielefeld"
         },
         {
           "tag": "Sa",
@@ -593,6 +765,14 @@
           "region": "hannover"
         },
         {
+          "tag": "Sa",
+          "datum": "19.",
+          "icon": "star",
+          "titel": "Weihnachtsoratorium von J. S. Bach, 19:30 Uhr",
+          "ort": "Konzert Theater Coesfeld",
+          "region": "coesfeld"
+        },
+        {
           "tag": "So",
           "datum": "20.",
           "icon": "note",
@@ -631,6 +811,22 @@
           "titel": "Filmmusik live, von Hans Zimmer bis John Williams",
           "ort": "Theater am Aegi",
           "region": "hannover"
+        },
+        {
+          "tag": "So",
+          "datum": "20.",
+          "icon": "glass",
+          "titel": "11. Großes Weihnachtssingen, 16 Uhr",
+          "ort": "Rudolf-Oetker-Halle",
+          "region": "bielefeld"
+        },
+        {
+          "tag": "So",
+          "datum": "20.",
+          "icon": "note",
+          "titel": "Paul Potts, Magic of Christmas",
+          "ort": "Johanniskirche",
+          "region": "bielefeld"
         }
       ]
     },
@@ -646,6 +842,14 @@
           "titel": "Salut Salon, Weihnachten mit Salut Salon",
           "ort": "Theater am Aegi",
           "region": "hannover"
+        },
+        {
+          "tag": "Mo",
+          "datum": "21.",
+          "icon": "note",
+          "titel": "Tom Gaebel & His Orchestra, A Swinging Christmas, 20 Uhr",
+          "ort": "Stadthalle Bielefeld",
+          "region": "bielefeld"
         },
         {
           "tag": "Di",
@@ -678,6 +882,14 @@
           "titel": "Letzter Tag: Weihnachtsmarkt und Lister Meile",
           "ort": "Hannover",
           "region": "hannover"
+        },
+        {
+          "tag": "Di",
+          "datum": "22.",
+          "icon": "star",
+          "titel": "Drei Haselnüsse für Aschenbrödel mit Live-Orchester",
+          "ort": "Stadthalle Bielefeld",
+          "region": "bielefeld"
         },
         {
           "tag": "Mi",
@@ -736,6 +948,22 @@
           "region": "hannover"
         },
         {
+          "tag": "Mo",
+          "datum": "28.",
+          "icon": "note",
+          "titel": "Eisheilige Nacht, Subway to Sally, Fiddler's Green und weitere",
+          "ort": "Lokschuppen",
+          "region": "bielefeld"
+        },
+        {
+          "tag": "Mo",
+          "datum": "28.",
+          "icon": "note",
+          "titel": "New York Gospel Stars",
+          "ort": "Rudolf-Oetker-Halle",
+          "region": "bielefeld"
+        },
+        {
           "tag": "Di",
           "datum": "29.",
           "icon": "note",
@@ -750,6 +978,14 @@
           "titel": "Schwanensee, Ballett in zwei Akten",
           "ort": "Theater am Aegi",
           "region": "hannover"
+        },
+        {
+          "tag": "Di",
+          "datum": "29.",
+          "icon": "note",
+          "titel": "The Busters, Fette Fierzich",
+          "ort": "Forum Bielefeld",
+          "region": "bielefeld"
         },
         {
           "tag": "ab",
@@ -892,6 +1128,16 @@
         "icon": "dinner",
         "titel": "Krimidinner in Hannover",
         "text": "05.12. und 12.12., Wyndham Hannover Atrium, 13.12. im Sheraton Pelikan Hotel"
+      },
+      {
+        "icon": "dinner",
+        "titel": "Tatort-Dinner in Bielefeld",
+        "text": "18.12., Habichtshöhe Restaurant & Events"
+      },
+      {
+        "icon": "note",
+        "titel": "Daniel Hope in der Rudolf-Oetker-Halle",
+        "text": "15.12., ein ruhiger Konzertabend zu zweit in Bielefeld"
       }
     ],
     "gruppen": [
@@ -929,6 +1175,16 @@
         "icon": "note",
         "titel": "Das Emsland singt! in Lingen",
         "text": "19.12., EmslandArena, Mitsingkonzert für große Runden"
+      },
+      {
+        "icon": "glass",
+        "titel": "Weihnachtssingen und SingAlong in Bielefeld",
+        "text": "13.12. im Movie, 20.12. in der Rudolf-Oetker-Halle"
+      },
+      {
+        "icon": "tent",
+        "titel": "Flic Flac X-MAS Show",
+        "text": "Bielefeld, ab 17.12. bis 10.01."
       }
     ]
   }
