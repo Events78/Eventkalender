@@ -35,6 +35,30 @@
     return (state.data.regionen || {})[key] || { name: key, farbe: "#14213D" };
   }
 
+  function linkFor(item) {
+    if (item.url) return { href: item.url, direkt: true };
+    var hay = (item.titel + " " + item.ort).toLowerCase();
+    var table = state.data.links || {};
+    var keys = Object.keys(table);
+    for (var i = 0; i < keys.length; i++) {
+      if (hay.indexOf(keys[i]) !== -1) return { href: table[keys[i]], direkt: true };
+    }
+    var q = item.titel + " " + item.ort.split(",")[0] + " 2026";
+    return { href: "https://duckduckgo.com/?q=" + encodeURIComponent(q), direkt: false };
+  }
+
+  function titleEl(item) {
+    var h = el("h3");
+    var l = linkFor(item);
+    var a = el("a", "tl" + (l.direkt ? "" : " such"), item.titel);
+    a.href = l.href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.title = l.direkt ? "Zur Webseite" : "Suche nach diesem Termin";
+    h.appendChild(a);
+    return h;
+  }
+
   function pill(key) {
     var r = region(key);
     var p = el("span", "pill", r.name);
@@ -88,7 +112,7 @@
       c.appendChild(icon(m.icon));
       var body = el("div");
       body.appendChild(el("p", "zeit", m.zeitraum));
-      body.appendChild(el("h3", null, m.titel));
+      body.appendChild(titleEl(m));
       body.appendChild(el("p", "meta", m.ort));
       var pl = el("p", "meta");
       pl.appendChild(pill(m.region));
@@ -122,7 +146,7 @@
         li.appendChild(d);
         li.appendChild(icon(t.icon));
         var body = el("div", "ev-body");
-        body.appendChild(el("h3", null, t.titel));
+        body.appendChild(titleEl(t));
         body.appendChild(el("p", null, t.ort));
         li.appendChild(body);
         li.appendChild(pill(t.region));

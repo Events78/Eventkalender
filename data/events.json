@@ -1187,5 +1187,14 @@
         "text": "Bielefeld, ab 17.12. bis 10.01."
       }
     ]
+  },
+  "links": {
+    "theater am aegi": "https://www.eventim.de/city/hannover-8/venue/theater-am-aegi-hannover-4259/",
+    "zag arena": "https://www.eventim.de/city/hannover-8/venue/zag-arena-hannover-4283/",
+    "emslandarena": "https://www.eventim.de/venue/emsland-arena-18369/",
+    "lagerhalle": "https://rausgegangen.de/en/locations/lagerhalle-osnabruck/",
+    "jovel": "https://rausgegangen.de/en/locations/jovel/",
+    "historischer weihnachtsmarkt": "https://erleben.osnabrueck.de/en/current-events/historischer-weihnachtsmarkt-osnabrueck/",
+    "weihnachtsmarkt hannover": "https://www.hannover.de/weihnachtsmarkt"
   }
 }
