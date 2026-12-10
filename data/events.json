@@ -1,9 +1,9 @@
 {
   "meta": {
     "titel": "Event-Guide Dezember 2026",
-    "untertitel": "Konzerte, Märkte, Shows und Silvester in Osnabrück, Münsterland, Hannover, Bielefeld, Minden, Borken, Coesfeld und Emsland",
+    "untertitel": "Konzerte, Märkte, Shows und Silvester in Osnabrück, Münsterland, Hannover, Bielefeld, Minden, Borken, Coesfeld und Emsland. Dazu Termine aus Pärchenclubs.",
     "zeitraum": "30.11. bis 31.12.2026",
-    "stand": "29.11.2026",
+    "stand": "10.12.2026",
     "hinweis": "Alle Angaben ohne Gewähr. Bitte vor dem Besuch beim Veranstalter prüfen."
   },
   "regionen": {
@@ -46,6 +46,18 @@
     "coesfeld": {
       "name": "Coesfeld",
       "farbe": "#8C6D1F"
+    },
+    "oldenburg": {
+      "name": "Oldenburger Land",
+      "farbe": "#3A6E8F"
+    },
+    "schaumburg": {
+      "name": "Schaumburg",
+      "farbe": "#8F3A6E"
+    },
+    "bonn": {
+      "name": "Bonn/Rhein-Sieg",
+      "farbe": "#4F5D2F"
     }
   },
   "maerkte": [
@@ -1196,5 +1208,397 @@
     "jovel": "https://rausgegangen.de/en/locations/jovel/",
     "historischer weihnachtsmarkt": "https://erleben.osnabrueck.de/en/current-events/historischer-weihnachtsmarkt-osnabrueck/",
     "weihnachtsmarkt hannover": "https://www.hannover.de/weihnachtsmarkt"
+  },
+  "paarclubs": {
+    "titel": "Pärchenclubs",
+    "lead": "Clubtermine im Dezember. Nur für Erwachsene. Vergangene Termine blenden sich automatisch aus.",
+    "stand": "10.12.2026",
+    "hinweis": "Keine Gewähr auf Vollständigkeit. Einlassbedingungen, Altersgrenzen, Preise und freie Plätze bitte vor der Anmeldung direkt beim Club oder im Veranstaltungseintrag prüfen. Wo nichts zu einzelnen Männern steht, sind die Einlassregeln nicht geprüft.",
+    "clubs": {
+      "life": {
+        "name": "LIFE – Club für Paare",
+        "ort": "Gescher",
+        "region": "borken",
+        "url": "https://duckduckgo.com/?q=LIFE%20Gescher"
+      },
+      "paradise": {
+        "name": "Paradise",
+        "ort": "Lingen",
+        "region": "emsland",
+        "url": "https://duckduckgo.com/?q=Paradise%20Lingen"
+      },
+      "hs": {
+        "name": "HS Lifestyle Club",
+        "ort": "Hude",
+        "region": "oldenburg",
+        "url": "https://duckduckgo.com/?q=HS%20Lifestyle%20Club%20Hude"
+      },
+      "passion": {
+        "name": "Club Passion",
+        "ort": "Stuhr",
+        "region": "diepholz",
+        "url": "https://duckduckgo.com/?q=Club%20Passion%20Stuhr"
+      },
+      "extra3": {
+        "name": "Swingerpark Extra-3",
+        "ort": "Bad Nenndorf",
+        "region": "schaumburg",
+        "url": "https://duckduckgo.com/?q=Swingerpark%20Extra-3%20Bad%20Nenndorf"
+      },
+      "chateau": {
+        "name": "Chateau Royal",
+        "ort": "Bad Honnef",
+        "region": "bonn",
+        "url": "https://duckduckgo.com/?q=Chateau%20Royal%20Bad%20Honnef"
+      }
+    },
+    "termine": [
+      {
+        "d": "2026-12-04",
+        "club": "chateau",
+        "zeit": "",
+        "titel": "Der junge Freitag – Nikolaus Special",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-04",
+        "club": "life",
+        "zeit": "ab 20 Uhr",
+        "titel": "Nikolaus-Project Young",
+        "info": "Für junge Paare und Frauen.",
+        "tags": [
+          "alter"
+        ]
+      },
+      {
+        "d": "2026-12-04",
+        "club": "passion",
+        "zeit": "ab 19 Uhr",
+        "titel": "Molly Party – 80er & 90er",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-05",
+        "club": "chateau",
+        "zeit": "19:30 Uhr",
+        "titel": "Sexy Santa Claus Party",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-05",
+        "club": "extra3",
+        "zeit": "ab 20 Uhr",
+        "titel": "„Alles teurer? Nicht bei uns!“",
+        "info": "",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-05",
+        "club": "life",
+        "zeit": "ab 20 Uhr",
+        "titel": "Santa Dreams in Red & White",
+        "info": "",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-05",
+        "club": "paradise",
+        "zeit": "ab 20 Uhr",
+        "titel": "Sexy Nikolaus Party",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-06",
+        "club": "paradise",
+        "zeit": "14 bis 21 Uhr",
+        "titel": "Paradise BDSM-Sunday",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-10",
+        "club": "hs",
+        "zeit": "",
+        "titel": "KinkArt – BDSM-Stammtisch",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-11",
+        "club": "chateau",
+        "zeit": "19 Uhr",
+        "titel": "Rocking X-Mas",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-11",
+        "club": "extra3",
+        "zeit": "ab 20 Uhr",
+        "titel": "Single trifft Single – Christmas Time",
+        "info": "",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-11",
+        "club": "passion",
+        "zeit": "ab 19 Uhr",
+        "titel": "Gangbang X-Mas Edition",
+        "info": "",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-12",
+        "club": "chateau",
+        "zeit": "19:30 Uhr",
+        "titel": "Königinnen der Nacht",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-12",
+        "club": "extra3",
+        "zeit": "ab 20 Uhr",
+        "titel": "Karibische Nacht",
+        "info": "Als Paarveranstaltung ausgeschrieben, für Trios gelten besondere Regeln.",
+        "tags": [
+          "pruefen"
+        ]
+      },
+      {
+        "d": "2026-12-12",
+        "club": "hs",
+        "zeit": "",
+        "titel": "Leuchtband-Party",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-12",
+        "club": "life",
+        "zeit": "ab 19 Uhr",
+        "titel": "LIFE-Casino-Night",
+        "info": "Für Paare und Frauen, elegante Abendgarderobe. Einlass 19 bis 21 Uhr. Laut JOYclub ausverkauft.",
+        "tags": [
+          "voll"
+        ]
+      },
+      {
+        "d": "2026-12-13",
+        "club": "hs",
+        "zeit": "ab 14:30 Uhr",
+        "titel": "Spa(ß) am Sonntag",
+        "info": "Bis zu fünf Einzelmänner.",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-13",
+        "club": "life",
+        "zeit": "14 bis 22 Uhr",
+        "titel": "Christmas-Gala mit der Live-Show „Christmas Joy“",
+        "info": "Einlassbedingungen bitte beim Club prüfen.",
+        "tags": []
+      },
+      {
+        "d": "2026-12-15",
+        "club": "passion",
+        "zeit": "15 bis 21 Uhr",
+        "titel": "HÜ-Afterwork-Party",
+        "info": "",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-18",
+        "club": "chateau",
+        "zeit": "19 Uhr",
+        "titel": "Erotischer Maskenball",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-18",
+        "club": "extra3",
+        "zeit": "ab 20 Uhr",
+        "titel": "Bi_InJecTioN – Papá Noel is coming",
+        "info": "Auch für einzelne bi Männer.",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-18",
+        "club": "hs",
+        "zeit": "",
+        "titel": "Düster Schnack – BDSM-Stammtisch",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-18",
+        "club": "paradise",
+        "zeit": "20 bis 3 Uhr",
+        "titel": "Party Club Relate",
+        "info": "Private Gruppenveranstaltung, Einlass nur mit bestätigter Anmeldung.",
+        "tags": []
+      },
+      {
+        "d": "2026-12-19",
+        "club": "chateau",
+        "zeit": "19:30 Uhr",
+        "titel": "Jung & Wild X-Mas Special",
+        "info": "",
+        "tags": [
+          "alter"
+        ]
+      },
+      {
+        "d": "2026-12-19",
+        "club": "hs",
+        "zeit": "",
+        "titel": "4. Geburtstag des HS Lifestyle Clubs",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-19",
+        "club": "life",
+        "zeit": "20 bis 4 Uhr",
+        "titel": "Project Young – Christmas Celebration",
+        "info": "Buchung nur per Vorkasse.",
+        "tags": [
+          "alter"
+        ]
+      },
+      {
+        "d": "2026-12-19",
+        "club": "passion",
+        "zeit": "ab 19 Uhr",
+        "titel": "Dirty X-Mas – Young Edition U45",
+        "info": "Altersgrenze und Einlass bitte im Veranstaltungseintrag prüfen.",
+        "tags": [
+          "alter"
+        ]
+      },
+      {
+        "d": "2026-12-23",
+        "club": "paradise",
+        "zeit": "18 bis 23 Uhr",
+        "titel": "Secret Wednesday",
+        "info": "",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-24",
+        "club": "chateau",
+        "zeit": "20 Uhr",
+        "titel": "Chateau Royal Holy Night",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-24",
+        "club": "paradise",
+        "zeit": "21 bis 2 Uhr",
+        "titel": "Heiligabend im Paradise",
+        "info": "Für alle Gäste, keine reine Paarveranstaltung.",
+        "tags": []
+      },
+      {
+        "d": "2026-12-26",
+        "club": "chateau",
+        "zeit": "19:30 Uhr",
+        "titel": "Chateau Royal Winterzauber",
+        "info": "Laut einer Veranstaltungsübersicht ausgebucht.",
+        "tags": [
+          "voll"
+        ]
+      },
+      {
+        "d": "2026-12-27",
+        "club": "hs",
+        "zeit": "",
+        "titel": "Winter-Camping, erotischer Weihnachtsmarkt und „Holy F***“",
+        "info": "Start des Winter-Campings.",
+        "tags": []
+      },
+      {
+        "d": "2026-12-28",
+        "club": "hs",
+        "zeit": "",
+        "titel": "Erotischer Weihnachtsmarkt und „Dreams & Sins – Xmas Edition“",
+        "info": "Bei Dreams & Sins sind einzelne Männer zugelassen.",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-29",
+        "club": "hs",
+        "zeit": "",
+        "titel": "Erotischer Weihnachtsmarkt und Leuchtband-Party",
+        "info": "",
+        "tags": []
+      },
+      {
+        "d": "2026-12-30",
+        "club": "hs",
+        "zeit": "",
+        "titel": "Erotischer Weihnachtsmarkt und 80er-, 90er- & 2000er-Party",
+        "info": "Einzelne Männer laut Preisliste vorgesehen.",
+        "tags": [
+          "einzel"
+        ]
+      },
+      {
+        "d": "2026-12-31",
+        "club": "chateau",
+        "zeit": "19 Uhr",
+        "titel": "Colorful New Year – Silvester-Gala",
+        "info": "",
+        "tags": [
+          "silvester"
+        ]
+      },
+      {
+        "d": "2026-12-31",
+        "club": "hs",
+        "zeit": "",
+        "titel": "Silvester mit Glitzer & Glamour",
+        "info": "",
+        "tags": [
+          "silvester"
+        ]
+      },
+      {
+        "d": "2026-12-31",
+        "club": "life",
+        "zeit": "19 bis 5 Uhr",
+        "titel": "Destination 2026/2027",
+        "info": "Silvesterparty mit Gala-Buffet und zwei Tanzflächen. Laut Beschreibung auch 15 ausgewählte Einzelmänner. Achtung: Der Club nennt an anderer Stelle eine Schließung bis einschließlich 31.12. Bitte direkt beim Club nachfragen.",
+        "tags": [
+          "einzel",
+          "pruefen",
+          "silvester"
+        ]
+      }
+    ]
   }
 }

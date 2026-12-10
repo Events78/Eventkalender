@@ -144,3 +144,16 @@ a.tl { color: inherit; text-decoration: none; border-bottom: 1px solid transpare
 a.tl:hover, a.tl:focus-visible { color: var(--gold-dark); border-bottom-color: currentColor; outline: none; }
 a.tl::after { content: " \2197"; font-size: .8em; color: var(--gold-dark); }
 a.tl.such::after { content: " \1F50D\FE0E"; opacity: .7; }
+
+/* Kategorien und Pärchenclubs */
+.filterrow2 { padding-top: 0; }
+.chips.kat .chip { font-weight: 600; }
+.ev.club .ico { background: #5A1F3D; color: #F4C6D6; }
+.ev-body p.clubname { color: var(--ink); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px !important; }
+.tag { font-size: .72rem; padding: 2px 8px; border-radius: 999px; background: #EFE4D2; color: var(--ink); }
+.tag-einzel { background: #E3ECF7; color: #1D3D66; }
+.tag-alter { background: #F3E6F7; color: #5B2370; }
+.tag-voll { background: #FBE3E3; color: #7A1D1D; }
+.tag-pruefen { background: #FFF0CC; color: #6B4A00; }
+.clubhinweis { font-size: .85rem; color: var(--muted); margin-top: 12px; }

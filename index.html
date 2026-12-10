@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Event-Guide Dezember 2026</title>
-<meta name="description" content="Konzerte, Märkte, Shows und Silvester in Osnabrück, Münsterland, Minden und Diepholz.">
+<meta name="description" content="Konzerte, Märkte, Shows, Silvester und Pärchenclubs in Osnabrück, Münsterland und Umgebung.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -35,6 +35,9 @@
 
 <nav class="filterbar" aria-label="Filter">
   <div class="wrap filterrow">
+    <div class="chips kat" id="katchips" role="group" aria-label="Kategorie wählen"></div>
+  </div>
+  <div class="wrap filterrow filterrow2">
     <div class="chips" id="chips" role="group" aria-label="Region wählen"></div>
     <label class="search">
       <span class="sr">Suche</span>
@@ -53,6 +56,13 @@
   </section>
 
   <div id="wochen"></div>
+
+  <section id="sek-clubs" aria-labelledby="h-clubs" hidden>
+    <h2 id="h-clubs">Pärchenclubs</h2>
+    <p class="lead" id="clubs-lead"></p>
+    <div id="clubs"></div>
+    <p class="clubhinweis" id="clubs-hinweis"></p>
+  </section>
 
   <section id="sek-tipps" aria-labelledby="h-tipps">
     <h2 id="h-tipps">Tipps</h2>

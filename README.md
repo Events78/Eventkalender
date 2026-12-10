@@ -24,6 +24,7 @@ Für einen neuen Monat tauschst du `meta`, `maerkte`, `wochen` und `tipps` aus. 
 - `maerkte`: icon, titel, zeitraum, ort, region
 - `wochen`: kw, von, bis, optional titel, und `termine` mit tag, datum, icon, titel, ort, region, optional `"silvester": true`
 - `tipps`: `paerchen` und `gruppen` mit icon, titel, text
+- `paarclubs`: eigene Kategorie Pärchenclubs. `clubs` enthält je Club name, ort, region und url. `termine` enthält d (Datum als 2026-12-24), club (Schlüssel aus `clubs`), zeit, titel, info und tags. Mögliche tags: einzel, alter, voll, pruefen, silvester. Vergangene Termine blendet die Seite selbst aus.
 
 Verfügbare Icons: tree, note, star, ticket, dinner, tent, glass, lantern.
 
